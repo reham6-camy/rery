@@ -1,0 +1,117 @@
+
+
+.banner {
+  position: relative;
+  width: 100%;
+}
+
+.banner img {
+  width: 100%;
+  height: 600px;
+  
+  border-bottom: 2px solid white;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 2px solid white;
+  display: flex;
+  justify-content: space-between; /* النصوص يسار - الأيقونات يمين */
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3); /* خلفية شفافة */
+  color: white;
+}
+
+.left-text {
+  display: flex;
+  gap: 30px; /* مسافة بين الكلمات */
+  font-size: 10px;
+}
+
+.right-icons {
+  display: flex;
+  gap: 50px; /* مسافة بين الأيقونات */
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column; /* يخلي الأيقونة فوق والاسم تحت */
+  align-items: center;
+  font-size: 10px;
+}
+
+.icon-item i {
+  font-size: 10px;
+  margin-bottom: 4px;
+}
+
+.icon-item :hover{
+    color: blue;
+}
+
+
+
+.overlay :hover{
+    color: blue;
+}
+
+.reh3{
+  text-align: center;
+  background-color: rgb(9, 9, 10);
+  color: rgb(3, 29, 113);
+}
+
+
+
+
+
+
+
+
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 10px;
+    justify-content: center;
+    padding: 20px;
+  }
+  figure {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+  }
+  figure img {
+    display: block;
+    width: 100%;
+    height: 80px;
+  }
+  figure figcaption {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 10px;
+  }
+  figure:hover figcaption {
+    opacity: 1;
+  }
+
+
+
+
+
+
+
+
+
+
